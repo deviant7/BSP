@@ -42,3 +42,4 @@
 - 10 Nov 2026: guide's comments on the short thesis; BSP1/BSP2 split decided (BSP1/README.md); memory/05.
 - 10 Nov 2026: Stage I deliverables in BSP1/ (paper-style report 39 pp, consulting deck 37 slides, Beamer 49 pp; README with split, design, rebuild); handoff 00, 02 §2.8, 03 Phase 8, 04 §4.17, 05, 12, 16 §16.0; memory 01, 05, 06, 09; docs README, 12; CLAUDE.md.
 - 27 Nov 2026: STAR parameter table re-run; ESTAR centre at grid edge, wider grid BIC 3,006,364 (ranking unchanged); memory/05, handoff/14.
+- 27 Nov 2026: BSP1/Requested PPT.pdf (Beamer deck without simulated-ban and H1 frames; source BSP1/requested_ppt/); memory/05, BSP1/README.

@@ -566,3 +566,9 @@
   simplification). **Finding:** with a wider grid (c 5-95%, gamma 0.01-100) ESTAR moves its centre to +34 bp (95th pct)
   and BIC improves to 3,006,364; still worse than LSTAR and SETAR, ranking unchanged. Written outputs (docs/15, report,
   decks) still quote the narrow-grid ESTAR; only "symmetric exponential fits clearly worse" is claimed there, which holds.
+- **27 Nov 2026: "Requested PPT".** User asked for a version of the Beamer deck without page 19 (simulated ban), page 33
+  (frictions, H1) and the H1 mentions on pages 40-41. Built `BSP1/Requested PPT.pdf` (47 pp) from
+  `BSP1/requested_ppt/main.tex` (copy of `BSP1/beamer/main.tex`; figures read from `../beamer/figs` and `../paper/figs`).
+  Removed: "A simulated ban" frame, "Frictions across stocks (H1)" frame, H1 row of the Stage I test summary, frictions
+  bullet of the conclusions. Original deck unchanged. Still mentioning frictions (not removed; told the user):
+  objectives item 5 "Do costs and frictions set its edges?", contributions item 4, and the H1 row of the predictions table.

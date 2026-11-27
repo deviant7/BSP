@@ -62,3 +62,8 @@ symbols. The model's derived statements are "Propositions", never "Results".
 - Beamer deck: `cd BSP1/beamer && pdflatex main.tex` twice; copy `main.pdf` to `../BSP1_Presentation_Academic_Nov2026.pdf`.
 - Checks: style scan (no em/en dashes, AI words, internal labels); number check (every decimal matched an analysis
   output on 10 Nov).
+
+## Requested PPT (27 Nov 2026)
+`Requested PPT.pdf` (47 pp), source `requested_ppt/main.tex`: the Beamer deck without the simulated-ban frame, the
+frictions (H1) frame, the H1 row of the test summary and the frictions bullet of the conclusions. Build:
+`cd BSP1/requested_ppt && pdflatex main.tex` twice, copy `main.pdf` to `../Requested PPT.pdf`.
