@@ -89,3 +89,9 @@
   is in the thesis. Mention the correction to the guide when the next document is sent.
 - Market cap is missing for some stock-years (15,227 of 15,790 in the delay panel have it), so size-controlled delay
   estimates use a slightly smaller sample.
+
+## Added 27 Nov 2026
+- ESTAR in `analysis/band_estimation.py` searches the centre only over the 30th-70th percentiles of x; the estimate
+  (+11.07 bp) sits at the edge. A wider grid gives centre +34 bp and BIC 3,006,364 (narrow grid 3,008,092). The BIC
+  ranking (SETAR < LSTAR < ESTAR < linear) is unchanged. If the band chapter is revised in Stage II, widen the grid and
+  report the wider-grid ESTAR.

@@ -558,3 +558,11 @@
   33.0 -> 45.6 bp, mostly between deciles 1 and 4) and `fig_rd_trading` (futures and R at 95%), scripts in
   `BSP1/scripts/`. Number check: 0 unmatched decimals. Report Approval page removed; certificate trimmed for Stage I
   (the "reached the standards ... award of the degree" sentence dropped). The guide has now SEEN the short thesis.
+- **27 Nov 2026 (explaining the Beamer deck to the user):** re-ran the STAR models (band_estimation.star) to give a
+  full parameter table: ESTAR gamma 0.158, c +11.07 (70th pct, the EDGE of its 30-70% grid), a -0.231, rho1 -0.533,
+  rho2 +0.400, outer -0.133, BIC 3,008,092, G>0.5 for 5% of obs; LSTAR gamma 0.667, c +5.44 (60th pct), a +0.864,
+  rho1 -0.117, rho2 -0.767, upper limit -0.884, BIC 3,005,545 (sd of x 39.375 bp). LSTAR is very gradual: slope -0.26
+  at x=-80, -0.38 at -34.5, -0.48 at 0, -0.56 at +23.9, -0.67 at +60 (so "weak below +5, strong above" is a
+  simplification). **Finding:** with a wider grid (c 5-95%, gamma 0.01-100) ESTAR moves its centre to +34 bp (95th pct)
+  and BIC improves to 3,006,364; still worse than LSTAR and SETAR, ranking unchanged. Written outputs (docs/15, report,
+  decks) still quote the narrow-grid ESTAR; only "symmetric exponential fits clearly worse" is claimed there, which holds.
